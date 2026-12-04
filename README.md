@@ -34,4 +34,4 @@ Depois, execute o programa:
 ## Links do projeto
 * **Repositório no GitHub:** https://github.com/felixsalmon/Projeto-3-de-Introdu-o-a-Programa-o---2026-2---Turma-Gustavo
 * **Site (GitHub Pages):** https://felixsalmon.github.io/Projeto-3-de-Introdu-o-a-Programa-o---2026-2---Turma-Gustavo/
-* **Vídeo de demonstração:** `[colocar aqui o link do vídeo]`
+* **Vídeo de demonstração:** https://youtu.be/3XzzamvY7y0
